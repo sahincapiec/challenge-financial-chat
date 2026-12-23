@@ -23,4 +23,8 @@ describe('.gitignore', () => {
     expect(entries).not.toContain('versions/');
     expect(entries).not.toContain('versions');
   });
+
+  it('ignores the AGENTS.md file', () => {
+    expect(gitignoreEntries()).toContain('AGENTS.md');
+  });
 });
