@@ -1,6 +1,6 @@
 {
   "name": "challenge-financial-chat",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "allow several users to talk in a chatroom and also to get stock quotes from an API using a specific command.",
   "main": "src/app.js",
   "scripts": {
@@ -18,18 +18,30 @@
     "quote"
   ],
   "dependencies": {
-    "amqplib": "^0.5.5",
+    "amqplib": "^0.10.9",
     "bcryptjs": "^2.4.3",
-    "express": "^4.17.1",
-    "hbs": "^4.1.0",
-    "jsonwebtoken": "^8.5.1",
-    "mongoose": "^5.8.11",
-    "request": "^2.88.0",
-    "validator": "^12.2.0"
+    "express": "^4.22.3",
+    "hbs": "^4.4.0",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.13.6",
+    "request": "^2.88.2",
+    "validator": "^13.15.35"
   },
   "devDependencies": {
     "jest": "^25.1.0",
     "nodemon": "^2.0.2",
     "supertest": "^4.0.2"
+  },
+  "overrides": {
+    "brace-expansion": "^1.1.16",
+    "cross-spawn": "^7.1.1",
+    "js-yaml": "^3.15.0",
+    "json5": "^2.2.2",
+    "lodash": "^4.18.0",
+    "minimatch": "^3.1.5",
+    "minimist": "^1.2.6",
+    "qs": "^6.16.0",
+    "semver": "^7.5.4",
+    "ws": "^7.5.10"
   }
 }
